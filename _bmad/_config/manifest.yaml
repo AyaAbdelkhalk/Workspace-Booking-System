@@ -1,0 +1,21 @@
+installation:
+  version: 6.8.0
+  installDate: 2026-06-21T21:42:45.123Z
+  lastUpdated: 2026-06-21T21:42:45.123Z
+modules:
+  - name: core
+    version: 6.8.0
+    installDate: 2026-06-21T21:42:45.047Z
+    lastUpdated: 2026-06-21T21:42:45.121Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+  - name: bmm
+    version: 6.8.0
+    installDate: 2026-06-21T21:42:44.982Z
+    lastUpdated: 2026-06-21T21:42:45.123Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+ides:
+  - kiro
